@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="520" height="140" viewBox="0 0 520 140">
+  <rect width="140" height="140" rx="30" fill="#080808"/>
+  <path d="M70 22 34 43v54l36 21 36-21V43z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M88 51c-5-5-11-8-19-8-12 0-21 7-21 16 0 9 7 13 20 16 10 3 13 5 13 10 0 5-5 9-12 9-8 0-15-4-20-9" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="m71 66 21 25" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <text x="165" y="88" font-family="Arial,sans-serif" font-size="55" font-weight="800" letter-spacing="1" fill="#080808">SHU CLIPS</text>
+</svg>
